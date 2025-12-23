@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace Category Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Marketplace Explorer</h1>
+            <p class="subtitle">Navigate categories with DSA & OOPS power</p>
+        </header>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search categories...">
+        </div>
+
+        <div class="breadcrumb-container">
+            <span class="breadcrumb-label">Path:</span>
+            <div id="breadcrumb" class="breadcrumb">Home</div>
+        </div>
+
+        <div class="main-content">
+            <div class="tree-container">
+                <div id="categoryTree" class="tree-root">
+                    <!-- Tree will be rendered here -->
+                    <div class="loading">Loading categories...</div>
+                </div>
+            </div>
+
+            <div class="info-panel">
+                <h3>Category Details</h3>
+                <div id="categoryDetails">
+                    <p>Select a category to view details.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
